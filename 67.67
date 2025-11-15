@@ -1,0 +1,7 @@
+696969696969696969696969696969696969   both tapes are now 9
+32767                                  start loop
+67 696969696969 911 67 911             add 3 to both tapes
+711                                    decrement counter
+255                                    end loop
+67 42                                  outputs 9*3*2 = 54 = "6"
+69 42                                  outputs 54+1 = 55 = "7"
